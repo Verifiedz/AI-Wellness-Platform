@@ -511,6 +511,7 @@ services:
       InternalServices__Notification__BaseUrl: 'http://notification-service:8080/'
       InternalServices__Notification__ApiKey: '${NOTIFICATION_INTERNAL_API_KEY}'
       Cors__AllowedOrigins__0: '${CORS_ORIGIN_0:-}'
+      Cors__AllowedOrigins__1: '${CORS_ORIGIN_1:-http://localhost:19006}'
       ASPNETCORE_URLS: 'http://+:8080'
       ASPNETCORE_ENVIRONMENT: 'Production'
       Sentry__Dsn: '${SENTRY_DSN_AUTH:-}'
