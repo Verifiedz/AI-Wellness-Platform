@@ -91,5 +91,10 @@ export function addNotificationResponseReceivedListener(handler) {
  * Retrieve the last notification response (app cold-started from a tap).
  */
 export function getLastNotificationResponse() {
+  // Not implemented by expo-notifications on web (it throws UnavailabilityError),
+  // and there is no "launched from a notification tap" on a web page anyway.
+  if (Platform.OS === 'web') {
+    return Promise.resolve(null);
+  }
   return Notifications.getLastNotificationResponseAsync();
 }
