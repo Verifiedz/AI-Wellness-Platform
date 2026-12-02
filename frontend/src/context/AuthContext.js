@@ -1,5 +1,5 @@
 import React, { createContext, useContext, useState, useCallback, useEffect } from 'react';
-import * as SecureStore from 'expo-secure-store';
+import * as SecureStore from '../utils/secureStorage';
 import { authApi } from '../services/authApi';
 import { apiClient } from '../services/api';
 import { useOnboarding } from './OnboardingContext';
